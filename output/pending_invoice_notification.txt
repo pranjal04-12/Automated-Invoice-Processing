@@ -1,0 +1,33 @@
+AUTOMATED INVOICE NOTIFICATION
+===================================
+
+Total invoices processed: 50
+Pending invoices: 25
+
+Pending Invoice Details:
+-----------------------------------
+INV001 | ABC Technologies | ₹25000 | Normal Priority
+INV003 | Global Supplies | ₹75000 | Medium Priority
+INV005 | Office Mart | ₹150000 | High Priority
+INV007 | Prime Services | ₹45000 | Normal Priority
+INV009 | NextGen Technologies | ₹12000 | Normal Priority
+INV011 | ABC Technologies | ₹25000 | Normal Priority
+INV013 | Global Supplies | ₹75000 | Medium Priority
+INV015 | Office Mart | ₹150000 | High Priority
+INV017 | Prime Services | ₹45000 | Normal Priority
+INV019 | NextGen Technologies | ₹12000 | Normal Priority
+INV021 | ABC Technologies | ₹25000 | Normal Priority
+INV023 | Global Supplies | ₹75000 | Medium Priority
+INV025 | Office Mart | ₹150000 | High Priority
+INV027 | Prime Services | ₹45000 | Normal Priority
+INV029 | NextGen Technologies | ₹12000 | Normal Priority
+INV031 | ABC Technologies | ₹25000 | Normal Priority
+INV033 | Global Supplies | ₹75000 | Medium Priority
+INV035 | Office Mart | ₹150000 | High Priority
+INV037 | Prime Services | ₹45000 | Normal Priority
+INV039 | NextGen Technologies | ₹12000 | Normal Priority
+INV041 | ABC Technologies | ₹25000 | Normal Priority
+INV043 | Global Supplies | ₹75000 | Medium Priority
+INV045 | Office Mart | ₹150000 | High Priority
+INV047 | Prime Services | ₹45000 | Normal Priority
+INV049 | NextGen Technologies | ₹12000 | Normal Priority
